@@ -14,7 +14,9 @@ If you consider applying for the project ideas below, it's a good idea to contac
 
 Here is a list of projects we think are interesting and can be managed within the timeframe of the Google Summer of Code
 
-1. Spatial varying compression intensities
+## 1. Spatial varying compression intensities
+Geospatial data can vary in its information density from one part of the world to another. A dataset containing streets will be very dense in cities but contains little information in remote places like the Alps or even the ocean. The same is also true for datasets about the ocean or the atmosphere. The variability of sea surface temperatures and currents is much larger in the vicinity of the golf stream than in the middle of the Atlantic at the equator. This variability might also change in time. A hurricane for example, has a lot of variability in winds, temperature and rain rates, and travels in addition across entire ocean basins.
 
+The challenge of this project is to improve xbitinfo to preserve the natural variability of these features but don't save artificial noise where the information density is rather low. This means in particular that more bits need to be preserved at locations of e.g. the hurricane than in the steadily blowing trade-wind regimes.
 
 See also [this discussion](https://github.com/observingClouds/xbitinfo/discussions/160)
