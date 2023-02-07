@@ -23,5 +23,6 @@ Currently, to preserve all real information, the maximum information content cal
 
 See also [this discussion](https://github.com/observingClouds/xbitinfo/discussions/160)
 
-- **Skills**: Python, familiarity with xarray, zarr and dask are beneficial
+- **Skills**: Python, familiarity with [xarray](xarray.pydata.org), [zarr](https://zarr.readthedocs.io/en/stable/) and [dask](https://www.dask.org/) are beneficial
+- **Difficulty**: Medium
 - **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds))
