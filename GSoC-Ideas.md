@@ -10,7 +10,7 @@ A good general introduction about the compression technique that we use is prese
 To play around with xbitinfo and to familiarise with its syntax, the [README](https://github.com/observingClouds/xbitinfo/blob/main/README.md) contains valuable information on how to install the necessary environment. A simple example is included there as well. Further usage examples are available at https://xbitinfo.readthedocs.io/. In case an issue occurs or documentation is missing, check the [current issues](https://github.com/observingClouds/xbitinfo/issues) and feel free to create a new one.
 
 ## Contact
-If you consider applying for the project ideas below, it's a good idea to contact the potential mentors before submitting the application to answer any questions you might have. Please also review our [contribution guidelines](https://github.com/observingClouds/xbitinfo/blob/main/CONTRIBUTING.rst)
+If you consider applying for the project ideas below, it's a good idea to contact the potential mentors before submitting the application to answer any questions you might have. Please also review our [contribution guidelines](https://github.com/observingClouds/xbitinfo/blob/main/CONTRIBUTING.rst).
 
 # Project ideas
 
