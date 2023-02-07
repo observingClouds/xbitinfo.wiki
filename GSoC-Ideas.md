@@ -8,7 +8,7 @@ Xbitinfo is an open-source Python package that enables lossy compression of geo-
 A good general introduction about the compression technique that we use is presented in this [clip](https://www.youtube.com/watch?v=kcbOdwfskmY) and this [Nature paper](https://doi.org/10.1038/s43588-021-00156-2). This introduces the general concept of bit rounding and the original [Julia implementation](https://github.com/milankl/BitInformation.jl). An introductory movie about the python implementation can be found [here](https://doi.org/10.5281/zenodo.7259092)
 
 ## Contact
-If you consider applying for the project ideas below, it's a good idea to contact @observingClouds before submitting the application to answer any questions you might have.
+If you consider applying for the project ideas below, it's a good idea to contact the potential mentors before submitting the application to answer any questions you might have.
 
 # Project ideas
 
@@ -25,4 +25,5 @@ See also [this discussion](https://github.com/observingClouds/xbitinfo/discussio
 
 - **Skills**: Python, familiarity with [xarray](xarray.pydata.org), [zarr](https://zarr.readthedocs.io/en/stable/) and [dask](https://www.dask.org/) are beneficial
 - **Difficulty**: Medium
+- **Project length**: 350 hour
 - **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Milan Klöwer ([@milankl](https://github.com/milankl))
