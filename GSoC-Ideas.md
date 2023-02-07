@@ -5,10 +5,12 @@
 Xbitinfo is an open-source Python package that enables lossy compression of geo-spatial data based on its information content. Embedded into the pangeo ecosystem, xbitinfo builds on top of xarray and dask and allows for fast compression and analysis of various data formats including netCDF and zarr. Xbitinfo addresses the challenge of increasingly large datasets that are currently created due to increasingly available compute power. Climate simulations with resolutions of sub-km scale with petabytes of output are just one example where xbitinfo can help to keep the dataset manageable.
 
 ## Getting started
-A good general introduction about the compression technique that we use is presented in this [clip](https://www.youtube.com/watch?v=kcbOdwfskmY) and this [Nature paper](https://doi.org/10.1038/s43588-021-00156-2). This introduces the general concept of bit rounding and the original [Julia implementation](https://github.com/milankl/BitInformation.jl). An introductory movie about the python implementation can be found [here](https://doi.org/10.5281/zenodo.7259092)
+A good general introduction about the compression technique that we use is presented in this [clip](https://www.youtube.com/watch?v=kcbOdwfskmY) and this [Nature paper](https://doi.org/10.1038/s43588-021-00156-2). This introduces the general concept of bit rounding and the original [Julia implementation](https://github.com/milankl/BitInformation.jl). An introductory movie about the python implementation can be found [here](https://doi.org/10.5281/zenodo.7259092).
+
+To play around with xbitinfo and to familiarise with its syntax, the [README](https://github.com/observingClouds/xbitinfo/blob/main/README.md) contains valuable information on how to install the necessary environment. A simple example is included there as well. Further usage examples are available at https://xbitinfo.readthedocs.io/. In case an issue occurs or documentation is missing, check the [current issues](https://github.com/observingClouds/xbitinfo/issues) and feel free to create a new one.
 
 ## Contact
-If you consider applying for the project ideas below, it's a good idea to contact the potential mentors before submitting the application to answer any questions you might have.
+If you consider applying for the project ideas below, it's a good idea to contact the potential mentors before submitting the application to answer any questions you might have. Please also review our [contribution guidelines](https://github.com/observingClouds/xbitinfo/blob/main/CONTRIBUTING.rst)
 
 # Project ideas
 
@@ -23,7 +25,7 @@ Currently, to preserve all real information, the maximum information content cal
 
 See also [this discussion](https://github.com/observingClouds/xbitinfo/discussions/160)
 
-- **Skills**: Python, familiarity with [xarray](xarray.pydata.org), [zarr](https://zarr.readthedocs.io/en/stable/) and [dask](https://www.dask.org/) are beneficial
+- **Skills**: Shell, Python, familiarity with [xarray](xarray.pydata.org), [zarr](https://zarr.readthedocs.io/en/stable/) and [dask](https://www.dask.org/) are beneficial
 - **Difficulty**: Medium
 - **Project length**: 350 hour
 - **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Milan Klöwer ([@milankl](https://github.com/milankl))
