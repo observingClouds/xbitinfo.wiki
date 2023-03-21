@@ -9,8 +9,28 @@ A good general introduction about the compression technique that we use is prese
 
 To play around with xbitinfo and to familiarise with its syntax, the [README](https://github.com/observingClouds/xbitinfo/blob/main/README.md) contains valuable information on how to install the necessary environment. A simple example is included there as well. Further usage examples are available at https://xbitinfo.readthedocs.io/. In case an issue occurs or documentation is missing, check the [current issues](https://github.com/observingClouds/xbitinfo/issues) and feel free to create a new one.
 
+It can also be very helpful to use your own dataset and try to compress it with the help of xbitinfo.
+
+If you plan to become a GSoC contributor, we encourage you to
+1. contact us early to show your interest in a project idea
+2. look through the current list of issues and identify one that you want to solve. You likely want to choose one that is marked as `good-first-issue`
+3. comment on the issue and request to be assigned to the issue so that we can make sure only one person is working on each issue
+4. open a pull request and discuss your contributions with the maintainers
+
 ## Contact
 If you consider applying for the project ideas below, it's a good idea to contact the potential mentors before submitting the application to answer any questions you might have. Please also review our [contribution guidelines](https://github.com/observingClouds/xbitinfo/blob/main/CONTRIBUTING.rst).
+
+# Writing the Proposal
+**Deadline April 4th!**
+
+- Select a project idea (see below) and write a detailed proposal following this [template](https://github.com/python-gsoc/python-gsoc.github.io/blob/master/ApplicationTemplate.md(https://github.com/python-gsoc/python-gsoc.github.io/blob/master/ApplicationTemplate.md)) using Google Docs (in advance!)
+- Plan your prepwork for the community bonding period (eg. a Proof-Of-Concept)
+- Define milestones for each evaluation phase (i.e. Prototype, Pilot / Final Demo)
+- Plan you weekly work & deliverables (tasking out: high-level goals for each milestone)
+- Describe the acceptance criteria ("Minimum Viable Product" of each phase)
+- Share an early draft and discuss your approach in the group with mentors. We are here to help! Do not forget to submit your application to the [Google system](https://summerofcode.withgoogle.com/) when ready, some days before the deadline (the server can be overloaded at last minute). Xbitinfo takes part in GSoC as a sub-org of The Python Software Foundation
+
+TIPs: read and follow the [GSoC guide](https://google.github.io/gsocguides/student/writing-a-proposal) & [PSF check-list](https://python-gsoc.org/index.html#apply)
 
 # Project ideas
 
