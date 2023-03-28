@@ -23,7 +23,7 @@ If you consider applying for the project ideas below, it's a good idea to contac
 # Writing the Proposal
 **Deadline April 4th!**
 
-- Select a project idea (see below) and write a detailed proposal following this [template](https://github.com/python-gsoc/python-gsoc.github.io/blob/master/ApplicationTemplate.md(https://github.com/python-gsoc/python-gsoc.github.io/blob/master/ApplicationTemplate.md)) using Google Docs (in advance!)
+- Select a project idea (see below) and write a detailed proposal following this [template](https://github.com/python-gsoc/python-gsoc.github.io/blob/master/ApplicationTemplate.md) using Google Docs (in advance!)
 - Plan your prepwork for the community bonding period (eg. a Proof-Of-Concept)
 - Define milestones for each evaluation phase (i.e. Prototype, Pilot / Final Demo)
 - Plan you weekly work & deliverables (tasking out: high-level goals for each milestone)
