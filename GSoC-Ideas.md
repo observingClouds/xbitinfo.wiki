@@ -21,7 +21,7 @@ If you plan to become a GSoC contributor, we encourage you to
 If you consider applying for the project ideas below, it's a good idea to contact the potential mentors before submitting the application to answer any questions you might have. Please also review our [contribution guidelines](https://github.com/observingClouds/xbitinfo/blob/main/CONTRIBUTING.rst).
 
 # Writing the Proposal
-**Deadline April 4th!**
+**Deadline to upload proposal at https://summerofcode.withgoogle.com/ is April 2th 18 UTC!**
 
 - Select a project idea (see below) and write a detailed proposal following this [template](https://github.com/python-gsoc/python-gsoc.github.io/blob/master/ApplicationTemplate.md) using Google Docs (in advance!)
 - Plan your prepwork for the community bonding period (eg. a Proof-Of-Concept)
@@ -36,16 +36,14 @@ TIPs: read and follow the [GSoC guide](https://google.github.io/gsocguides/stude
 
 Here is a list of projects we think are interesting and can be managed within the timeframe of the Google Summer of Code
 
-## 1. Spatial varying compression intensities
-Geospatial data can vary in its information density from one part of the world to another. A dataset containing streets will be very dense in cities but contains little information in remote places like the Alps or even the ocean. The same is also true for datasets about the ocean or the atmosphere. The variability of sea surface temperatures and currents is much larger in the vicinity of the golf stream than in the middle of the Atlantic at the equator. This variability might also change in time. A hurricane for example, has a lot of variability in winds, temperature and rain rates, and travels in addition across entire ocean basins.
+## 1. Boosting performance
+Datasets are continuously increasing in size and geo-scientific datasets are no exception to this. Satellites are continuously gathering higher and higher resolved images and also simulations of weather and climate resolve more and more details.
 
-The challenge of this project is to improve xbitinfo to preserve the natural variability of these features but not to save artificial noise where the information density is rather low. This means in particular that more bits need to be preserved at locations of e.g. the hurricane than in the steadily blowing trade-wind regimes.
+This challenge aims at improving the performance of the algorithm and its implementation in particular the calculation of the bitinformation content. Options are to analyse any bottlenecks in the dask implementation and/or interacting with the Julia implementation BitInformation.jl.
 
-Currently, to preserve all real information, the maximum information content calculated by xbitinfo (how many bytes need to be kept of a number to save the actual information) needs to be used for the entire dataset. The 'boring' parts of the datasets can therefore be less efficiently compressed as they actually could.
+Related issues are: [#223](https://github.com/observingClouds/xbitinfo/issues/223), [#98](https://github.com/observingClouds/xbitinfo/issues/98)
 
-See also [this discussion](https://github.com/observingClouds/xbitinfo/discussions/160)
-
-- **Skills**: Shell, Python, familiarity with [xarray](xarray.pydata.org), [zarr](https://zarr.readthedocs.io/en/stable/) and [dask](https://www.dask.org/) are beneficial
+- **Skills**: Shell, Python, familiarity with [xarray](xarray.pydata.org), [zarr](https://zarr.readthedocs.io/en/stable/) and [dask](https://www.dask.org/) and [Julia](https://julialang.org/) are highly beneficial.
 - **Difficulty**: Medium
 - **Project length**: 350 hour
 - **Potential mentors**: Hauke Schulz ([@observingClouds](https://github.com/observingClouds)), Milan Klöwer ([@milankl](https://github.com/milankl))
