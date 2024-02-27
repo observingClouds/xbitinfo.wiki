@@ -73,3 +73,28 @@ This project would, as a first step, involve the bitinformation analysis of data
 - **Difficulty**: Difficult
 - **Project length**: 350 hour
 - **Potential mentors**: Milan Klöwer ([@milankl](https://github.com/milankl)), Hauke Schulz ([@observingClouds](https://github.com/observingClouds))
+
+## 4. Compressing the ERA5 global weather reanalysis dataset
+
+[ERA5](https://cds.climate.copernicus.eu/cdsapp#!/dataset/reanalysis-era5-single-levels?tab=overview) is the most 
+widely used dataset that describes the world's weather from 1940 to present at 25km global resolution and hourly
+time steps. It is used as the ground truth for many machine learning applications and the
+[weatherbench](https://github.com/google-research/weatherbench2) benchmark. It contains variables like
+temperature, wind, humidity, precipitation, radiation or pressure on 137 vertical levels from the surface far
+up into the stratosphere. 
+
+The idea of this project is not to improve xbitinfo to be better at compression datasets such as ERA5 but,
+conversly, to use xbitinfo to compress (a subset of) ERA5 as best as possible and improve xbitinfo on the way,
+resoling issues as their appear. In contrast to other projects that are largely issue driven, you'd
+probably create a lot of issues on the way and hopefully resolve as many as possible. Could we compress
+ERA5 5x, 10x, 20x or maybe even 50x smaller than the original data as it's available on the Copernicus
+climate data store? Anything might be possible, but you'd also want to not sacrifice speed too much:
+Compressing the entire dataset at 1MB/s is likely too slow, 100MB/s would already be much better.
+And then there's, of course, information that shouldn't unnecessarily be lost on the way. Could you
+achieve all of this while preserving at least 99% of real information? You see that, in practice,
+compression is an optimization game between size, speed and information. 
+
+- **Skills**: Background in maths/informatics or similar field, familiarity with Shell, Python, [xarray](xarray.pydata.org), [zarr](https://zarr.readthedocs.io/en/stable/) and [dask](https://www.dask.org/) are beneficial
+- **Difficulty**: Difficult but also lots of room for creativity
+- **Project length**: 350 hour
+- **Potential mentors**: Milan Klöwer ([@milankl](https://github.com/milankl)), Hauke Schulz ([@observingClouds](https://github.com/observingClouds))
