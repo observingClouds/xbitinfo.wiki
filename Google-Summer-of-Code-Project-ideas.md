@@ -1,0 +1,1 @@
+[click here](https://github.com/observingClouds/xbitinfo/wiki/GSoC-Ideas)
